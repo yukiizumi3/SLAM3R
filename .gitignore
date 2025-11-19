@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Models and Data
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+checkpoints/
+models/
+data/
+dataset/
+
+# Results
+results/
+output/
+*.ply
+*.pcd
+*.log
+
+# CUDA build artifacts
+*.o
+*.cubin
+*.fatbin
+
+# Temporary files
+*.tmp
+*.bak
+*~
+.DS_Store
