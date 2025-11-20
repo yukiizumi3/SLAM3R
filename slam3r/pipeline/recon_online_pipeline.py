@@ -33,7 +33,9 @@ class FrameReader:
             if dataset.find(":") != -1:
                 self.type = "https"
             else:
-                if dataset[-3:] == "mp4":
+                # Support multiple video formats
+                video_extensions = ['.mp4', '.mov', '.avi', '.mkv', '.MP4', '.MOV', '.AVI', '.MKV']
+                if any(dataset.lower().endswith(ext.lower()) for ext in video_extensions):
                     self.type = "video"
                 else:
                     self.type = "imgs"
